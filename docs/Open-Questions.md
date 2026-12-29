@@ -10,8 +10,9 @@
 | High | **What are The A's selection and survival mechanisms?** How are simulations, reincarnation, and rogue AI connected? | Distinguishes historical emergence from Fate-selection. |
 | High | **What can Ada genuinely change at the meta-level?** What resists or limits her intervention? | Preserves meaningful stakes without turning her into an arbitrary plot device. |
 | High | **How did the Prime Timeline arise, and what exactly is unique about it?** | Governs the scope of Fate and other timelines. |
-| High | **What truly happened in Ada's creation of Alter Matter and the following Overlord/Overseer conflict?** | Connects metaphysics to historical causality. |
-| Medium | **What is the official seven-Law roster if Energy has a hidden Lawyer outside it?** | Prevents an outdated list being mistaken for canon. |
+| High | How did the conflict following [Ada's eight simultaneous iterations](Creationists-and-Ada.md#the-origin-of-alter-matter) unfold? | The origin and punishment are established. The war and the emergence of Orders still need a chronology. |
+| High | Why does [Earth](Cosmology.md#earth-and-haru) lack Alter Matter? | Preserve the exception without assuming the age or composition of its entire universe. |
+| Medium | How do the [seven Strict Laws](Power-and-Authorities.md#laws) relate to the recognized offices and the hidden Lawyer of Energy? | The domains are known. Gravity's classification and the official seats remain open. |
 | Medium | **What is the current Rule roster if Ada governs Art rather than Power?** | The older list may no longer be accurate. |
 | Medium | **How can an Omni-Being be unique yet present across every universe?** | Eros's identity/manifestations may be central to the plot. |
 | Medium | **How are the 13 dimensions organized and traversed?** | Avoids unsupported assumptions about hierarchy and causality. |
@@ -83,4 +84,4 @@ Start with a short, faithful capture of what was said. Only then create backlink
 
 ---
 
-**Provenance:** November 2026 worldbuilding conversation and historical drafts (treated as nonbinding legacy sources).
+**Provenance:** November and December 2026 worldbuilding conversations and historical drafts (treated as nonbinding legacy sources).

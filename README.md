@@ -2,9 +2,7 @@
 
 > **Work in progress · Story spoilers · Provisional recovery**
 
-This repository is the independent worldbuilding reference for **The Indigo Project**, a setting spanning narrative fiction, games, and potentially animation. It is **not** the Spellware Engineering game repository: the two projects may share concepts, but their design documents and canon must not be conflated.
-
-This is an **initial snapshot**, reconstructed from the creator's November 2026 discussions. Only a small fraction of the larger story has been discussed. This repository must therefore **never be treated as a complete world bible**.
+This archive collects the shared cosmology, characters and history of **The Indigo Project** across fiction, games and potential animation. It began with the creator's November 2026 accounts and remains incomplete. Individual series have their own research notes. Game mechanics and implementation details belong in the respective game repositories.
 
 ## Start here
 
@@ -14,6 +12,7 @@ This is an **initial snapshot**, reconstructed from the creator's November 2026 
 | The 13 dimensions and kinds of beings | [Cosmology](docs/Cosmology.md) |
 | Creationists, Ada, Pandora, the curse, and The God's Will | [Creationists & Ada](docs/Creationists-and-Ada.md) |
 | Laws, Rules, Orders, and Alter Matter | [Power & Authorities](docs/Power-and-Authorities.md) |
+| Alter Matter in everyday life and industry | [Spellware Series](docs/Spellware-Series/README.md) |
 | Gaps, retcons, and things not yet decided | [Open Questions](docs/Open-Questions.md) |
 
 ## Evidence and canon policy

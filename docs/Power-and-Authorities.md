@@ -16,11 +16,25 @@ These labels and the meanings of specific offices must not be conflated. In part
 
 ### Laws
 
-The creator says that the **Laws themselves are already satisfactorily defined**; no revision should be forced merely to make the system look more like RPG magic.
+**Creator-confirmed.** The seven original Strict Laws determine how far someone can bend reality before intervention. Overseers enforce those limits. Lawyers and natural reality manipulators, including Sorcerers, Espers and Devils, could bend reality before Alter Matter existed.
 
-In the **older power-system document**, the named Law domains included **Time & Space**, **Gravity**, **Matter (Hal)**, **Energy (Enerji)**, **Reality**, **Infinity**, and **Nullity**.
+The easiest operation for a Lawyer can also be the clearest violation of their Law. The following are the seven domains in the creator's account of Lawbreaking.
 
-**Important current correction:** The creator describes a **hidden Lawyer of Energy**, who exists but **is not part of the recognized seven**. Therefore the older list should **not** be pasted as the current seven-seat roster without reconciliation. The identity and precise official structure remain unstated here.
+| Strict Law | Example or limit described |
+| --- | --- |
+| Time | Freeze time. |
+| Space | Establish an infinite domain or infinite space. |
+| Matter | Reverse ordinary matter into antimatter. |
+| Reality | Alter reality as a whole. |
+| Energy | Produce infinite energy. |
+| Infinity | Named among the seven. No particular technique was specified. |
+| Nullity | Named among the seven. No particular technique was specified. |
+
+The creator compares many of these extremes to multiplying or dividing by *null*. Division by null evokes the destruction of a universe. This is a recurring motif. The exact operation for each Law remains unspecified.
+
+**Matter.** Ordinary transformations must respect the constraints on matter. Even antimatter combustion is forbidden. A Lawyer of Matter could easily reverse matter into antimatter, but unchecked manipulation could implode the universe. Alter Matter gives the setting a second route to transformation through a substance that violates the ordinary Law of Matter.
+
+**Offices and legacy terminology.** The older power-system document grouped Time and Space and included Gravity, Matter (Hal), Energy (Enerji), Reality, Infinity and Nullity. The newer account separates Time and Space. It does not settle Gravity's current classification. The creator also describes a hidden Lawyer of Energy outside the recognized seven. The list of Laws above does not establish who occupies the recognized offices.
 
 Other established examples: **Eros Rai** is Overseer of Time (also referred to as Time and Space), and **Styx Rai** is a Lawyer and an Absolute Being.
 
@@ -44,20 +58,14 @@ The creator has also described the **Orders as emerging after the conflict follo
 
 ## Alter Matter / Art Particles
 
-**Alter Matter** (also called **Art Particles**) is the extraordinary medium of Arts. The creator describes it as matter which **violates the ordinary Law of Matter** and can be altered into different Orders/phenomena.
+**Alter Matter**, also called **Art Particles**, is mutable quantum matter with both wave and particle behavior. [Ada's rebellion](Creationists-and-Ada.md#the-origin-of-alter-matter) introduced it into the multiverse. It is distinct from antimatter. The technique called *Antimatter* in legacy writing is a separate usage.
 
-- Ada is described as **its inventor/creator**, during events surrounding an attempt to destroy the universe.
-- Its existence helps explain why ordinary physical constraints and magical phenomena can coexist.
-- The exact conservation principles and interactions with the **hidden Lawyer of Energy** are **not yet specified**.
+Alter Matter can persist as water and later be reconfigured as stone by a different Artist. It occurs freely and within dust, water, trees and magical beasts. A tree can contain Alter Matter while its wood remains ordinary. In humans it can lie dormant. Living beings imbued with Art resist manipulation. Contesting control of Art Particles is a major sport, likened to a tug-of-war. The precise mechanism of resistance, conservation and control remains open.
 
-Avoid substituting purely real-world conservation laws for this fictional mechanism or assuming Alter Matter is automatically literal antimatter. “Antimatter” also appears as a named technique in legacy writing, and different usages need to be kept separate.
+**Artists** develop ways to manipulate Alter Matter. Ada could do so directly. Civilization's later techniques and instruments are not prerequisites for her powers. See [the Spellware series](Spellware-Series/README.md) for industrial applications.
 
-## Cross-project boundary
-
-The **Spellware Engineering** game explores programmable spells with **Codes**, **Crowns**, **Formae**, **Grimoires**, and **Art Boards**. Those are game-system designs. They are **not** automatically universal requirements for how all Arts users in all Indigo installments work.
-
-This repository records **setting-level metaphysics** and narrative canon. Do not import implementation-dependent casting constraints without explicit creator confirmation.
+[Earth in *Paranormal Bestari*](Cosmology.md#creation-after-ada) has Espers despite having no Alter Matter. Esper abilities predate Art.
 
 ---
 
-**Provenance:** Creator's November 2026 lore corrections; older *Indigo Power System* treated as legacy reference only.
+**Provenance:** Creator accounts from November and December 2026. The older *Indigo Power System* supplies legacy terminology.

@@ -6,7 +6,9 @@
 
 **Creationists** are beings tasked with creating **universes and simulations**. Their floating halos carry **plates** arranged to resemble wings. The plates represent worlds credited to their creations. The outward appearance is similar to wings, but these are **halo structures**, not conventional feathered wings.
 
-Creationists have an instinctive aversion to Ada. Other Creationists shun her even without meeting her. **Pandora is the sole stated exception.** The underlying cause of this shared instinct has not been explained.
+Creationists can feel disdain for Ada without ever having met her or even knowing who she is. The creator describes this aversion as a curse. **Pandora is the sole stated exception** to the aversion toward Ada. Its cause remains unknown.
+
+Creationists also react with disgust to Alter Matter, even as its use has become commonplace among the inhabitants of almost every universe. They cannot keep it out of [new universes](Cosmology.md#creation-after-ada) by refusing to use it. Whether Pandora shares their reaction to the substance is unknown.
 
 ### Two exceptions that reveal the system's limits
 
@@ -29,9 +31,17 @@ Pandora is also described as both a **Lawyer and a Ruler**; his Creationist stat
 - **Godmother of Sirius Rai**.
 - A recurring antagonist in different installments of *The Indigo*, rather than the universal focus of every story.
 
-The creator describes Ada as having attempted to **destroy the universe**, an event linked to the **creation of Alter Matter**. Its aftermath escalated into conflict involving **Overlords and Overseers**, followed by the formation of **Orders**. The exact chronology, reasons, mechanisms, and extent of the war remain to be retold.
+## The origin of Alter Matter
 
-Ada's wing/plate exploit predates the Alter Matter events; she was already the **Ruler of Art** and an **Indigo** at that stage.
+**Creator-confirmed, major spoilers.** Ada had already taken credit for **twelve accelerated iterations** before the events below. She was already an Indigo and the Ruler of Art. The earlier account of her plates and the following account of her rebellion describe different events.
+
+Ada rebelled as a failed Creationist. During her attempt to destroy the universe she forced the multiverse through **eight iterations of universes at once**. This corrupted matter and produced a glitch in its nature. Ada could change the nature of the resulting substance, [Alter Matter](Power-and-Authorities.md#alter-matter--art-particles), at will. Why simultaneous iterations had this effect remains unexplained.
+
+The [Law of Matter](Power-and-Authorities.md#laws) forbids transformations that could implode a universe. Ada's solution was matter whose nature could itself be changed. The creator describes the cost as including genocide. The victims and sequence of events have yet to be detailed.
+
+Ada could manipulate Alter Matter directly. She gained near-omnipotence, omniscience and other extraordinary powers, and established the **Rules of Art**. How those Rules relate to her earlier office as Ruler of Art is unresolved. These powers do not settle the limits of her influence over Fate.
+
+Before Ada could become a new god, the Overlords and Overseers punished her, with Pandora/Pleiades playing a central role. Pandora's curse below was part of that punishment. Conflict involving Overlords and Overseers followed the creation of Alter Matter. The Orders emerged after the conflict. The war's participants, motives and detailed chronology are still open.
 
 ## Pandora's curse
 
@@ -81,4 +91,4 @@ Ada's premise connects [The Indigo's guaranteed goal fulfillment](Fate-Indigos-a
 
 ---
 
-**Provenance:** Creator's November 2026 account, overriding older identifications of Ada as “Ruler of Power.” Older diary passages are historical context, not automatically current canon.
+**Provenance:** Creator accounts from November and December 2026. Older references to Ada as Ruler of Power are legacy material.
