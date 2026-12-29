@@ -13,6 +13,7 @@ This archive collects the shared cosmology, characters and history of **The Indi
 | Creationists, Ada, Pandora, the curse, and The God's Will | [Creationists & Ada](docs/Creationists-and-Ada.md) |
 | Laws, Rules, Orders, and Alter Matter | [Power & Authorities](docs/Power-and-Authorities.md) |
 | Alter Matter in everyday life and industry | [Spellware Series](docs/Spellware-Series/README.md) |
+| The magical repair trade | [Staffware Engineering](docs/Spellware-Series/Staffware-Engineering/README.md) |
 | Gaps, retcons, and things not yet decided | [Open Questions](docs/Open-Questions.md) |
 
 ## Evidence and canon policy

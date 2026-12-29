@@ -20,6 +20,6 @@ Much of *The Indigo* follows exceptional figures who manipulate the Laws directl
 
 ## Project direction
 
-*Spellware Engineering* is postponed. *Staffware Engineering* is a working title for a smaller proposed prototype about a magical repair shop. Its place in the story, characters and workshop are undecided.
+*Spellware Engineering* is postponed. [Staffware Engineering](Staffware-Engineering/README.md) is the working title for a smaller project about a magical repair shop. Its place in the story, characters and workshop are undecided.
 
-Keep setting research here. The [Spellware Engineering repository](https://github.com/elderaka/SpellwareEngineering) owns game design, casting grammar, instrument specifications and implementation.
+Keep setting research here. The [Spellware Engineering repository](https://github.com/elderaka/SpellwareEngineering) holds the original casting grammar and instrument designs. Each game project owns its own mechanics, tuning and implementation.
